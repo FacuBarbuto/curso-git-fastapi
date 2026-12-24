@@ -9,3 +9,4 @@ def saludar(nombre):
     return f"Hola {nombre}, bienvenido a mi aplicación"
 
 print(saludar("Juan"))
+profesion = "Desarrollador de Software"
