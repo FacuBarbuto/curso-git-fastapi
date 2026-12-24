@@ -1,5 +1,5 @@
 print("Hola, estoy aprendiendo Git y FastAPI")
-nombre = "Desarrollador"
+nombre = "Programador Python"
 print(f"Bienvenido, {nombre}")
 edad = 25
 print(f"Mi edad es {edad}")
