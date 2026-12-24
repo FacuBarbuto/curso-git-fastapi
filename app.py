@@ -10,3 +10,7 @@ def saludar(nombre):
 
 print(saludar("Juan"))
 profesion = "Desarrollador de Software"
+def mostrar_mensaje():
+    return "Mi primer proyecto publicado en GitHub"
+
+print(mostrar_mensaje())
